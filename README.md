@@ -1,15 +1,26 @@
-# Rock, Paper, Scissors Game 🎮
+# Rock, Paper, Scissors
 
-A classic implementation of the fun Rock, Paper, Scissors game built using Python and Jupyter Notebook. Part of my personal programming portfolio and data science learning journey.
+A Rock, Paper, Scissors game in a Jupyter notebook, written as a set of practice
+tasks: read the player's choice, let the computer pick, apply the rules, keep
+score, then play again.
 
-## Features ✨
-* Interactive user input and game loop (`Play again [Y/N]`).
-* Random computer choice generation.
-* Real-time score tracking for both the player and the computer.
-* Clean and structured conditional logic.
+## What it does
 
-## How to Run 🚀
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/MohamedEmadEldien1/Rock-Paper-Scissor-Game.git](https://github.com/MohamedEmadEldien1/Rock-Paper-Scissor-Game.git)
-   
+- Reads the player's choice with `input()`.
+- Picks the computer's choice at random.
+- Prints the winner of each round.
+- Keeps the player's score and the computer's score over three rounds.
+- Asks whether to play again and starts a new game.
+
+## Files
+
+`Rock, Paper, Scissor Game.ipynb` holds the game. Each task in the notebook is a
+markdown cell with the task, followed by the code that solves it. The last code
+cell is the finished version: three rounds, a score for both sides, and a loop
+that asks whether to play again.
+
+## How to run
+
+1. Open `Rock, Paper, Scissor Game.ipynb` in Jupyter or Google Colab.
+2. Run the cells from the top, or jump to the last code cell for the finished game.
+3. Type Rock, Paper or Scissor when it asks.
